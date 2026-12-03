@@ -45,14 +45,8 @@ if (menuButton && navLinks) {
 
 if (articleMenuButton && articleSubmenu) {
   articleMenuButton.addEventListener("click", () => {
+    if (!window.matchMedia("(max-width: 650px)").matches) return;
     const isExpanded = articleMenuButton.getAttribute("aria-expanded") === "true";
     setArticleMenuExpanded(!isExpanded);
-  });
-
-  articleMenuGroup.addEventListener("pointerleave", () => {
-    if (window.matchMedia("(min-width: 651px)").matches) {
-      if (articleMenuGroup.contains(document.activeElement)) articleMenuButton.blur();
-      setArticleMenuExpanded(false);
-    }
   });
 }

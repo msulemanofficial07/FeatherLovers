@@ -13,3 +13,4 @@ footer{background:var(--forest-dark);color:#d5e0d8;padding:36px 0 28px}footer .b
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.post-card{transition:none}}
 .nav-submenu{top:100%;margin-top:0}
 @media(max-width:650px){.nav-article-group:not(.expanded):hover .nav-submenu,.nav-article-group:not(.expanded):focus-within .nav-submenu{display:none}}
+@media(max-width:650px){.nav-submenu[hidden]{display:none!important}}
